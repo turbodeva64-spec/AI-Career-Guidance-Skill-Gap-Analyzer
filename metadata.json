@@ -1,0 +1,6 @@
+{
+  "name": "AI Smart Learning Assistant",
+  "description": "A full-stack educational workspace for personalized tutoring, structured topic explanations, adaptive quizzes, document summarization, and study analytics aligned with UN SDG 4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
